@@ -1,0 +1,14 @@
+ .animated {
+            animation: colorChange 1s infinite alternate ease-in-out;
+        }
+
+        @keyframes colorChange {
+            0% {
+                fill: red;
+                stroke: green;
+            }
+            100% {
+                fill: green;
+                stroke: red;
+            }
+        }
